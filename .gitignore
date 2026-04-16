@@ -1,0 +1,8 @@
+# Ignore build output folders
+bin/
+obj/
+
+# Ignore Visual Studio/VS Code user files
+*.user
+*.suo
+*.vs
